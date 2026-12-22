@@ -1,0 +1,22 @@
+Firestrike Mail ist eine quelloffene E-Mail-App für IMAP- und POP3-Konten. Sie spricht nur mit deinem eigenen Mailserver.
+
+<b>Funktionen</b>
+
+* Mehrere Konten und gemeinsamer Posteingang
+* Push-Benachrichtigungen und Abgleich im Hintergrund
+* Suche auf dem Gerät und auf dem Server
+* OpenPGP-Verschlüsselung (PGP/MIME) mit einer eigenen OpenPGP-App
+* Widgets für den Startbildschirm
+* Helles und dunkles Design im Firestrike-Stil
+
+<b>Datenschutz</b>
+
+* Keine Nutzungsdaten, kein Tracking, keine Werbung
+* Keine Spendenaufrufe und keine Fernschalter für Funktionen
+* Beim Einrichten eines Kontos sucht die App die Servereinstellungen zu deiner E-Mail-Domain, siehe Datenschutzhinweis im Quellcode-Repository
+
+<b>Quellcode</b>
+
+Quellcode, Fehlermeldungen und Datenschutzhinweis: https://github.com/Celestial0579/firestrike-mail
+
+Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.

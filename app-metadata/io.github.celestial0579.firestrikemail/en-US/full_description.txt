@@ -1,0 +1,22 @@
+Firestrike Mail is an open-source email app for IMAP and POP3 accounts. It talks only to your own mail server.
+
+<b>Features</b>
+
+* Multiple accounts and a unified inbox
+* Push notifications and background synchronization
+* Local and server-side search
+* OpenPGP email encryption (PGP/MIME) with a separate OpenPGP app
+* Home screen widgets
+* Light and dark theme in the Firestrike look
+
+<b>Privacy</b>
+
+* No usage data, no tracking, no ads
+* No donation prompts and no remote feature switches
+* During account setup the app looks up the server settings for your email domain, see the privacy note in the source repository
+
+<b>Source code</b>
+
+Source code, issues and the privacy note: https://github.com/Celestial0579/firestrike-mail
+
+Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.

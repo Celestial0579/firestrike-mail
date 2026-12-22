@@ -1,0 +1,1 @@
+Private E-Mail-App für den eigenen Mailserver. Kein Tracking, keine Werbung.
