@@ -1,3 +1,17 @@
 K-9 Mail
 Copyright 2008-2016, K-9 Mail Developers
 Copyright 2005-2016, The Android Open Source Project
+
+Firestrike Mail
+Copyright 2026 The Firestrike Mail contributors
+
+Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.
+The changes for Firestrike Mail are licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Exception: the Firestrike brand images (app-firestrike/src/main/res/drawable/fs_symbol_*.xml,
+app-firestrike/src/main/res/mipmap-anydpi-v26/fs_symbol.xml,
+app-firestrike/src/main/res/drawable-nodpi/fs_app_logo.png and
+app-firestrike/theme/src/commonMain/composeResources/drawable/firestrike_symbol.png) are
+Copyright 2026 Celestial0579, all rights reserved, and are not licensed under the Apache License.
+Their use is governed by MARKE.md in https://github.com/Celestial0579/firestrike-branding.
+Forks must replace them with their own images.

@@ -87,6 +87,8 @@ include(
     ":app-thunderbird:benchmarks",
 )
 
+include(":app-firestrike", ":app-firestrike:theme")
+
 include(":benchmarks")
 
 include(

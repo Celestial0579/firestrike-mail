@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Firestrike Mail</string>
+
+    <string name="about_app_authors_k9">Mitwirkende an Firestrike Mail</string>
+    <string name="about_app_authors_thunderbird">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
+
+    <string name="onboarding_welcome_import_button">Einstellungen importieren</string>
+    <string name="onboarding_welcome_developed_by">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
+
+    <string name="migration_qrcode_scanning_instructions">QR-Code im Rahmen ausrichten</string>
+
+    <string name="dialog_autocrypt_mutual_learn_more">Du kannst <a href="https://autocrypt.org/">hier klicken</a>, um mehr zu erfahren.</string>
+
+    <string name="settings_ui_telemetry_description">Firestrike Mail erfasst und sendet keine Nutzungsdaten.</string>
+</resources>

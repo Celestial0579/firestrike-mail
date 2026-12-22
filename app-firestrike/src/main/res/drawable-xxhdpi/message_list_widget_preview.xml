@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Preview of the message list widget in the widget picker. Replaces the upstream screenshot (which shows the
+  upstream app name) with a neutral sketch in the brand colors. Same name and density folder as the upstream
+  image, so this file takes its place.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="336dp"
+    android:height="252dp"
+    android:viewportWidth="336"
+    android:viewportHeight="252">
+    <!-- Widget body -->
+    <path android:fillColor="@color/fs_hell_grund" android:pathData="M0,0h336v252h-336z" />
+    <!-- Header bar -->
+    <path android:fillColor="@color/fs_hell_stahl" android:pathData="M0,0h336v44h-336z" />
+    <path android:fillColor="@color/fs_hell_flaeche" android:pathData="M16,18h120v8h-120z" />
+    <path android:fillColor="@color/fs_hell_funke" android:pathData="M304,14h16v16h-16z" />
+    <!-- Message 1 -->
+    <path android:fillColor="@color/fs_hell_flaeche" android:pathData="M8,56h320v40h-320z" />
+    <path android:fillColor="@color/fs_hell_text" android:pathData="M20,65h150v8h-150z" />
+    <path android:fillColor="@color/fs_hell_linie" android:pathData="M20,79h240v6h-240z" />
+    <path android:fillColor="@color/fs_hell_text_leise" android:pathData="M284,65h32v6h-32z" />
+    <!-- Message 2 -->
+    <path android:fillColor="@color/fs_hell_flaeche" android:pathData="M8,104h320v40h-320z" />
+    <path android:fillColor="@color/fs_hell_text" android:pathData="M20,113h130v8h-130z" />
+    <path android:fillColor="@color/fs_hell_linie" android:pathData="M20,127h210v6h-210z" />
+    <path android:fillColor="@color/fs_hell_text_leise" android:pathData="M284,113h32v6h-32z" />
+    <!-- Message 3 -->
+    <path android:fillColor="@color/fs_hell_flaeche" android:pathData="M8,152h320v40h-320z" />
+    <path android:fillColor="@color/fs_hell_text" android:pathData="M20,161h110v8h-110z" />
+    <path android:fillColor="@color/fs_hell_linie" android:pathData="M20,175h180v6h-180z" />
+    <path android:fillColor="@color/fs_hell_text_leise" android:pathData="M284,161h32v6h-32z" />
+    <!-- Message 4 -->
+    <path android:fillColor="@color/fs_hell_flaeche" android:pathData="M8,200h320v40h-320z" />
+    <path android:fillColor="@color/fs_hell_text" android:pathData="M20,209h90v8h-90z" />
+    <path android:fillColor="@color/fs_hell_linie" android:pathData="M20,223h150v6h-150z" />
+    <path android:fillColor="@color/fs_hell_text_leise" android:pathData="M284,209h32v6h-32z" />
+</vector>

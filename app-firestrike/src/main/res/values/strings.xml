@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Firestrike Mail overrides of upstream strings that name the upstream projects or their people.
+  Every string here must also be in values-de/strings.xml (the app ships English and German only).
+-->
+<resources>
+    <string name="app_name">Firestrike Mail</string>
+
+    <!-- About screen -->
+    <string name="about_app_authors_k9">Firestrike Mail contributors</string>
+    <string name="about_app_authors_thunderbird">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
+
+    <!-- Onboarding welcome screen -->
+    <string name="onboarding_welcome_import_button">Import settings</string>
+    <string name="onboarding_welcome_developed_by">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
+
+    <!-- Settings import via QR code -->
+    <string name="migration_qrcode_scanning_instructions">Align the QR code with the frame</string>
+
+    <!-- Autocrypt dialog: link to the Autocrypt project instead of an upstream blog post -->
+    <string name="dialog_autocrypt_mutual_learn_more">You can <a href="https://autocrypt.org/">click here</a> to learn more.</string>
+
+    <!-- Hidden while telemetry is off (no-op); overridden so no upstream text remains. -->
+    <string name="settings_ui_telemetry_description">Firestrike Mail does not collect or send usage data.</string>
+</resources>

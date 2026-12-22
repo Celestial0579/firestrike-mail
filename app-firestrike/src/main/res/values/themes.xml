@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Firestrike Mail themes. Colors come only from the brand roles in firestrike.xml (copied unchanged from the
+  branding repository); the mapping to Material roles matches FirestrikeColorSchemes.kt for the Compose screens.
+-->
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <style name="ShapeAppearance.Firestrike.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">@dimen/fs_radius</item>
+    </style>
+    <style name="ShapeAppearance.Firestrike.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">@dimen/fs_radius</item>
+    </style>
+    <style name="ShapeAppearance.Firestrike.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">@dimen/fs_radius</item>
+    </style>
+
+    <style name="Theme2.Firestrike.Light" parent="Theme2.Main.Light">
+        <item name="colorPrimary">@color/fs_hell_stahl</item>
+        <item name="colorOnPrimary">@color/fs_hell_flaeche</item>
+        <item name="colorPrimaryContainer">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnPrimaryContainer">@color/fs_hell_stahl_tief</item>
+
+        <item name="colorSecondary">@color/fs_hell_glut</item>
+        <item name="colorOnSecondary">@color/fs_hell_flaeche</item>
+        <item name="colorSecondaryContainer">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnSecondaryContainer">@color/fs_hell_text</item>
+
+        <item name="colorTertiary">@color/fs_hell_glut</item>
+        <item name="colorOnTertiary">@color/fs_hell_flaeche</item>
+        <item name="colorTertiaryContainer">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnTertiaryContainer">@color/fs_hell_text</item>
+
+        <item name="colorError">@color/fs_hell_glut</item>
+        <item name="colorOnError">@color/fs_hell_flaeche</item>
+        <item name="colorErrorContainer">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnErrorContainer">@color/fs_hell_glut</item>
+
+        <item name="colorSurfaceDim">@color/fs_hell_flaeche_tief</item>
+        <item name="colorSurface">@color/fs_hell_grund</item>
+        <item name="colorSurfaceBright">@color/fs_hell_flaeche</item>
+        <item name="colorOnSurface">@color/fs_hell_text</item>
+        <item name="colorOnSurfaceVariant">@color/fs_hell_text_leise</item>
+
+        <item name="colorSurfaceContainerLowest">@color/fs_hell_flaeche</item>
+        <item name="colorSurfaceContainerLow">@color/fs_hell_flaeche</item>
+        <item name="colorSurfaceContainer">@color/fs_hell_flaeche</item>
+        <item name="colorSurfaceContainerHigh">@color/fs_hell_flaeche_tief</item>
+        <item name="colorSurfaceContainerHighest">@color/fs_hell_flaeche_tief</item>
+
+        <item name="colorSurfaceInverse">@color/fs_hell_stahl_tief</item>
+        <item name="colorOnSurfaceInverse">@color/fs_hell_flaeche</item>
+        <item name="colorPrimaryInverse">@color/fs_dunkel_funke</item>
+
+        <item name="colorOutline">@color/fs_hell_text_leise</item>
+        <item name="colorOutlineVariant">@color/fs_hell_linie</item>
+
+        <item name="colorPrimaryFixed">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnPrimaryFixed">@color/fs_hell_stahl_tief</item>
+        <item name="colorPrimaryFixedDim">@color/fs_hell_linie</item>
+        <item name="colorOnPrimaryFixedVariant">@color/fs_hell_stahl</item>
+
+        <item name="colorSecondaryFixed">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnSecondaryFixed">@color/fs_hell_text</item>
+        <item name="colorSecondaryFixedDim">@color/fs_hell_linie</item>
+        <item name="colorOnSecondaryFixedVariant">@color/fs_hell_glut</item>
+
+        <item name="colorTertiaryFixed">@color/fs_hell_flaeche_tief</item>
+        <item name="colorOnTertiaryFixed">@color/fs_hell_text</item>
+        <item name="colorTertiaryFixedDim">@color/fs_hell_linie</item>
+        <item name="colorOnTertiaryFixedVariant">@color/fs_hell_glut</item>
+
+        <!-- Material 3 tone based surface colors, mapped as in the upstream app themes -->
+        <item name="android:colorBackground">@color/fs_hell_grund</item>
+        <item name="colorOnBackground">@color/fs_hell_text</item>
+        <item name="colorSurfaceVariant">@color/fs_hell_flaeche_tief</item>
+
+        <!-- Brand: edges stay edges -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Firestrike.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Firestrike.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Firestrike.LargeComponent</item>
+
+        <!-- Custom attributes -->
+        <item name="appLogo">@drawable/fs_app_logo</item>
+    </style>
+
+    <style name="Theme2.Firestrike.Dark" parent="Theme2.Main.Dark">
+        <item name="colorPrimary">@color/fs_dunkel_stahl</item>
+        <item name="colorOnPrimary">@color/fs_dunkel_flaeche</item>
+        <item name="colorPrimaryContainer">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnPrimaryContainer">@color/fs_dunkel_stahl_tief</item>
+
+        <item name="colorSecondary">@color/fs_dunkel_glut</item>
+        <item name="colorOnSecondary">@color/fs_dunkel_flaeche</item>
+        <item name="colorSecondaryContainer">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnSecondaryContainer">@color/fs_dunkel_text</item>
+
+        <item name="colorTertiary">@color/fs_dunkel_glut</item>
+        <item name="colorOnTertiary">@color/fs_dunkel_flaeche</item>
+        <item name="colorTertiaryContainer">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnTertiaryContainer">@color/fs_dunkel_text</item>
+
+        <item name="colorError">@color/fs_dunkel_glut</item>
+        <item name="colorOnError">@color/fs_dunkel_flaeche</item>
+        <item name="colorErrorContainer">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnErrorContainer">@color/fs_dunkel_glut</item>
+
+        <item name="colorSurfaceDim">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorSurface">@color/fs_dunkel_grund</item>
+        <item name="colorSurfaceBright">@color/fs_dunkel_flaeche</item>
+        <item name="colorOnSurface">@color/fs_dunkel_text</item>
+        <item name="colorOnSurfaceVariant">@color/fs_dunkel_text_leise</item>
+
+        <item name="colorSurfaceContainerLowest">@color/fs_dunkel_flaeche</item>
+        <item name="colorSurfaceContainerLow">@color/fs_dunkel_flaeche</item>
+        <item name="colorSurfaceContainer">@color/fs_dunkel_flaeche</item>
+        <item name="colorSurfaceContainerHigh">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorSurfaceContainerHighest">@color/fs_dunkel_flaeche_tief</item>
+
+        <item name="colorSurfaceInverse">@color/fs_dunkel_stahl_tief</item>
+        <item name="colorOnSurfaceInverse">@color/fs_dunkel_flaeche</item>
+        <item name="colorPrimaryInverse">@color/fs_hell_glut</item>
+
+        <item name="colorOutline">@color/fs_dunkel_text_leise</item>
+        <item name="colorOutlineVariant">@color/fs_dunkel_linie</item>
+
+        <item name="colorPrimaryFixed">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnPrimaryFixed">@color/fs_dunkel_stahl_tief</item>
+        <item name="colorPrimaryFixedDim">@color/fs_dunkel_linie</item>
+        <item name="colorOnPrimaryFixedVariant">@color/fs_dunkel_stahl</item>
+
+        <item name="colorSecondaryFixed">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnSecondaryFixed">@color/fs_dunkel_text</item>
+        <item name="colorSecondaryFixedDim">@color/fs_dunkel_linie</item>
+        <item name="colorOnSecondaryFixedVariant">@color/fs_dunkel_glut</item>
+
+        <item name="colorTertiaryFixed">@color/fs_dunkel_flaeche_tief</item>
+        <item name="colorOnTertiaryFixed">@color/fs_dunkel_text</item>
+        <item name="colorTertiaryFixedDim">@color/fs_dunkel_linie</item>
+        <item name="colorOnTertiaryFixedVariant">@color/fs_dunkel_glut</item>
+
+        <!-- Material 3 tone based surface colors, mapped as in the upstream app themes -->
+        <item name="android:colorBackground">@color/fs_dunkel_grund</item>
+        <item name="colorOnBackground">@color/fs_dunkel_text</item>
+        <item name="colorSurfaceVariant">@color/fs_dunkel_flaeche_tief</item>
+
+        <!-- Brand: edges stay edges -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Firestrike.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Firestrike.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Firestrike.LargeComponent</item>
+
+        <!-- Custom attributes -->
+        <item name="appLogo">@drawable/fs_app_logo</item>
+    </style>
+
+    <style name="Theme2.Firestrike.DayNight" parent="Theme2.Firestrike.Light" />
+
+    <!-- Startup animation: dark before Android 9, following the system theme from Android 9 (values-v28) -->
+    <style name="Theme.Firestrike.Startup" parent="Theme2.Firestrike.Dark" />
+
+    <style name="Theme.Firestrike.Light" parent="Theme2.Firestrike.Light">
+        <item name="actionModeCloseDrawable">@drawable/ic_close</item>
+        <item name="actionBarPopupTheme">@style/Widget.App.ActionMode.PopupMenu</item>
+        <item name="toolbarStyle">@style/Widget.App.Toolbar</item>
+
+        <!-- Legacy styles -->
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+
+        <item name="iconStarColor">@color/fs_hell_funke</item>
+
+        <item name="textColorPrimaryRecipientDropdown">@android:color/primary_text_light</item>
+        <item name="textColorSecondaryRecipientDropdown">@android:color/secondary_text_light</item>
+
+        <!-- Swipe actions: Stahl for neutral actions, Funke for star, Glut for destructive actions -->
+        <item name="messageListSwipeSelectColor">@color/fs_hell_stahl</item>
+        <item name="messageListSwipeToggleReadColor">@color/fs_hell_stahl</item>
+        <item name="messageListSwipeToggleStarColor">@color/fs_hell_funke</item>
+        <item name="messageListSwipeArchiveColor">@color/fs_hell_stahl</item>
+        <item name="messageListSwipeDeleteColor">@color/fs_hell_glut</item>
+        <item name="messageListSwipeSpamColor">@color/fs_hell_glut</item>
+        <item name="messageListSwipeMoveColor">@color/fs_hell_stahl</item>
+
+        <item name="contactPictureFallbackDefaultBackgroundColor">#ffababab</item>
+        <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_light</item>
+        <item name="contactTokenBackgroundColor">@color/fs_hell_flaeche_tief</item>
+        <item name="tintColorBulletPointPositive">#77aa22</item>
+        <item name="tintColorBulletPointNegative">#dd2222</item>
+        <item name="tintColorBulletPointNeutral">#888</item>
+
+        <!-- OpenPGP state colors carry meaning (trusted, untrusted, error) and stay as upstream -->
+        <item name="openpgp_black">#000</item>
+        <item name="openpgp_orange">#FF8800</item>
+        <item name="openpgp_red">#CC0000</item>
+        <item name="openpgp_green">#669900</item>
+        <item name="openpgp_blue">#336699</item>
+        <item name="openpgp_grey">#bbb</item>
+        <item name="openpgp_dark_grey">#888</item>
+    </style>
+
+    <style name="Theme.Firestrike.Dark" parent="Theme2.Firestrike.Dark">
+        <item name="actionModeCloseDrawable">@drawable/ic_close</item>
+        <item name="actionBarPopupTheme">@style/Widget.App.ActionMode.PopupMenu</item>
+        <item name="toolbarStyle">@style/Widget.App.Toolbar</item>
+
+        <!-- Legacy styles -->
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+
+        <item name="iconStarColor">@color/fs_dunkel_funke</item>
+
+        <item name="textColorPrimaryRecipientDropdown">@android:color/primary_text_dark</item>
+        <item name="textColorSecondaryRecipientDropdown">@android:color/secondary_text_dark</item>
+
+        <!-- Swipe actions: Stahl for neutral actions, Funke for star, Glut for destructive actions -->
+        <item name="messageListSwipeSelectColor">@color/fs_dunkel_stahl</item>
+        <item name="messageListSwipeToggleReadColor">@color/fs_dunkel_stahl</item>
+        <item name="messageListSwipeToggleStarColor">@color/fs_dunkel_funke</item>
+        <item name="messageListSwipeArchiveColor">@color/fs_dunkel_stahl</item>
+        <item name="messageListSwipeDeleteColor">@color/fs_dunkel_glut</item>
+        <item name="messageListSwipeSpamColor">@color/fs_dunkel_glut</item>
+        <item name="messageListSwipeMoveColor">@color/fs_dunkel_stahl</item>
+
+        <item name="contactTokenBackgroundColor">@color/fs_dunkel_flaeche_tief</item>
+        <item name="contactPictureFallbackDefaultBackgroundColor">#ff606060</item>
+        <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_dark</item>
+        <item name="tintColorBulletPointPositive">#77aa22</item>
+        <item name="tintColorBulletPointNegative">#dd2222</item>
+        <item name="tintColorBulletPointNeutral">#bbb</item>
+
+        <!-- OpenPGP state colors carry meaning (trusted, untrusted, error) and stay as upstream -->
+        <item name="openpgp_black">#fff</item>
+        <item name="openpgp_orange">#ee7700</item>
+        <item name="openpgp_red">#CC0000</item>
+        <item name="openpgp_green">#77aa00</item>
+        <item name="openpgp_blue">#6699cc</item>
+        <item name="openpgp_grey">#888</item>
+        <item name="openpgp_dark_grey">#bbb</item>
+    </style>
+
+    <style name="Theme.Firestrike.Light.Dialog.Translucent" parent="Theme.Material3.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+
+        <item name="colorPrimary">@color/fs_hell_stahl</item>
+        <item name="colorOnPrimary">@color/fs_hell_flaeche</item>
+        <item name="colorSurface">@color/fs_hell_grund</item>
+        <item name="colorOnSurface">@color/fs_hell_text</item>
+
+        <item name="tintColorBulletPointPositive">#77aa22</item>
+        <item name="tintColorBulletPointNegative">#dd2222</item>
+        <item name="tintColorBulletPointNeutral">#bbb</item>
+    </style>
+
+    <style name="Theme.Firestrike.Light.Dialog" parent="Theme.Firestrike.Light" />
+    <style name="Theme.Firestrike.Dark.Dialog" parent="Theme.Firestrike.Dark" />
+
+    <style name="Theme.Firestrike.Dark.Dialog.Translucent" parent="Theme.Material3.Dark.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Translucent</item>
+
+        <item name="colorPrimary">@color/fs_dunkel_stahl</item>
+        <item name="colorOnPrimary">@color/fs_dunkel_flaeche</item>
+        <item name="colorSurface">@color/fs_dunkel_grund</item>
+        <item name="colorOnSurface">@color/fs_dunkel_text</item>
+
+        <item name="tintColorBulletPointPositive">#77aa22</item>
+        <item name="tintColorBulletPointNegative">#dd2222</item>
+        <item name="tintColorBulletPointNeutral">#bbb</item>
+    </style>
+
+    <style name="Theme.Firestrike.DayNight" parent="Theme.Firestrike.Light" />
+    <style name="Theme.Firestrike.DayNight.Dialog" parent="Theme.Firestrike.Light.Dialog" />
+    <style name="Theme.Firestrike.DayNight.Dialog.Translucent" parent="Theme.Firestrike.Light.Dialog.Translucent" />
+
+</resources>

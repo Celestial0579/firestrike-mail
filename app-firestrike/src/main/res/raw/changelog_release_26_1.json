@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "version": "26.1",
+  "versioncode": 260100,
+  "date": "2026-12-23",
+  "notes": [
+    {
+      "type": "new",
+      "text": "First release of Firestrike Mail, based on upstream version 26.1"
+    },
+    {
+      "type": "new",
+      "text": "Firestrike look: brand colors in light and dark theme, square edges, own app icon"
+    },
+    {
+      "type": "changed",
+      "text": "No usage data, no donation prompts, no remote feature flags, no built-in OAuth sign-in"
+    }
+  ]
+}

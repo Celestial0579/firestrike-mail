@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme2.Firestrike.DayNight" parent="Theme2.Firestrike.Dark" />
+
+    <style name="Theme.Firestrike.DayNight" parent="Theme.Firestrike.Dark" />
+    <style name="Theme.Firestrike.DayNight.Dialog" parent="Theme.Firestrike.Dark.Dialog" />
+    <style name="Theme.Firestrike.DayNight.Dialog.Translucent" parent="Theme.Firestrike.Dark.Dialog.Translucent" />
+
+</resources>

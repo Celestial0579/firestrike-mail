@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Languages offered in the language setting; keep in sync with localeFilters in build.gradle.kts. -->
+    <string-array name="supported_languages" translatable="false">
+        <item />
+        <item>de</item>
+        <item>en</item>
+    </string-array>
+</resources>
