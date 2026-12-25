@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Launcher icon before Android 8 (no adaptive icons): the brand raster symbol, referenced instead of
+  copied (lint IconDuplicates). From Android 8 on, mipmap-anydpi-v26/fs_symbol.xml is used.
+-->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/fs_app_logo"
+    android:gravity="fill" />

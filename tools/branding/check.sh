@@ -4,7 +4,7 @@
 # firestrike-branding repository at the commit in tools/branding/PIN.
 #   1. marke.py abgleichen app-firestrike/src/main/res/values/firestrike.xml --streng
 #   2. every file of exporte/android/symbol/ is byte-identical in app-firestrike/src/main/res/
-#   3. the raster symbol exporte/raster/site-icon-512.png is byte-identical in its three app copies
+#   3. the raster symbol exporte/raster/site-icon-512.png is byte-identical in its two app copies
 # Usage: tools/branding/check.sh [BRANDING_CHECKOUT]
 #   Without an argument the pinned commit is fetched into a temporary directory.
 #   PYTHON (default python3) selects the interpreter.
@@ -68,7 +68,7 @@ for f in $files; do
 done
 
 raster=$src/exporte/raster/site-icon-512.png
-for copy in "$res/drawable-nodpi/fs_app_logo.png" "$res/mipmap-nodpi/fs_symbol.png" \
+for copy in "$res/drawable-nodpi/fs_app_logo.png" \
     "app-firestrike/theme/src/commonMain/composeResources/drawable/firestrike_symbol.png"; do
     if ! cmp -s "$raster" "$root/$copy"; then
         echo "branding: $copy differs from exporte/raster/site-icon-512.png" >&2
