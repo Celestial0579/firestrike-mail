@@ -90,6 +90,8 @@ level (26.1 → 260100).
 
 1. checks: brand files, remote feature flag tripwire, no upstream workflows present
 2. debug APK, unsigned release APK (uploaded as artifacts), unit tests and lint of `app-firestrike`
+3. lint policy: upstream modules keep the upstream setting (warnings allowed, `config/lint/lint.xml`);
+   `app-firestrike` itself must have no lint finding at all (`tools/firestrike/check-own-lint.py`)
 
 ### Upstream workflows
 

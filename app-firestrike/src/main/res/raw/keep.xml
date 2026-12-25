@@ -1,3 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Changelog files are read by name at runtime. The brand tokens in values/firestrike.xml are the
+  complete, byte-identical export of firestrike-branding (checked by tools/branding/check.sh); the
+  file cannot be trimmed, so the tokens this app does not use yet are kept here on purpose.
+-->
 <resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@raw/changelog_release_*,@raw/changelog_index" />
+    tools:keep="@raw/changelog_release_*,@raw/changelog_index,@color/fs_*,@dimen/fs_*,@string/fs_schrift_*,@integer/fs_*" />

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Preview of the message list widget in the widget picker. Replaces the upstream screenshot (which shows the
-  upstream app name) with a neutral sketch in the brand colors. Same name and density folder as the upstream
-  image, so this file takes its place.
+  upstream app name) with a neutral sketch in the brand colors. Same name as the upstream image; the anydpi folder
+  wins over the upstream drawable-xxhdpi PNG on every density, so this file takes its place.
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="336dp"
-    android:height="252dp"
+    android:width="200dp"
+    android:height="150dp"
     android:viewportWidth="336"
     android:viewportHeight="252">
     <!-- Widget body -->
