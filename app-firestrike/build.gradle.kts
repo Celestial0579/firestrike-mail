@@ -112,6 +112,16 @@ dependencies {
     implementation(projects.feature.widget.shortcut)
     implementation(projects.feature.widget.unread)
 
+    // Firestrike Mail: calendar and contacts tabs and the DAVx5 hand-off (see FIRESTRIKE.md)
+    implementation(projects.feature.firestrike.common)
+    implementation(projects.feature.firestrike.dav)
+    implementation(projects.feature.firestrike.calendar)
+    implementation(projects.feature.firestrike.contacts)
+    implementation(libs.androidx.core.ktx)
+    // Supertypes of the shared AccountSettingsFragment, which the account settings hook refers to
+    implementation(libs.androidx.preference)
+    implementation(libs.preferencex)
+
     implementation(libs.androidx.work.runtime)
 
     debugImplementation(projects.backend.demo)

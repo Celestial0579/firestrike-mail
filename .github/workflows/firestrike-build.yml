@@ -1,5 +1,6 @@
 ---
-# Firestrike Mail: build, test and lint the app-firestrike module.
+# Firestrike Mail: build, test and lint the app-firestrike module and its own feature modules
+# (feature/firestrike/*).
 # The upstream workflows are removed on this branch (see FIRESTRIKE.md, "Upstream workflows").
 # No secrets are used: release APKs are built unsigned.
 name: Firestrike - Build
@@ -118,7 +119,13 @@ jobs:
         uses: ./.github/actions/setup-gradle
 
       - name: Run unit tests
-        run: ./gradlew :app-firestrike:testFossDebugUnitTest
+        run: >-
+          ./gradlew
+          :app-firestrike:testFossDebugUnitTest
+          :feature:firestrike:common:testDebugUnitTest
+          :feature:firestrike:dav:testDebugUnitTest
+          :feature:firestrike:calendar:testDebugUnitTest
+          :feature:firestrike:contacts:testDebugUnitTest
 
   lint:
     name: Quality - lint
@@ -140,8 +147,12 @@ jobs:
       - name: Run Android lint
         run: ./gradlew :app-firestrike:lintFossDebug
 
-      - name: Firestrike module has no lint findings
-        run: python3 tools/firestrike/check-own-lint.py app-firestrike/build/reports/lint-results-fossDebug.xml
+      # The app report includes the feature modules (lint checkDependencies).
+      - name: Firestrike modules have no lint findings
+        run: >-
+          python3 tools/firestrike/check-own-lint.py
+          app-firestrike/build/reports/lint-results-fossDebug.xml
+          app-firestrike/ feature/firestrike/
 
       - name: Upload lint report
         if: ${{ always() }}

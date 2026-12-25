@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firestrike_contacts_title">Kontakte</string>
+    <string name="firestrike_contacts_back">Zurück</string>
+    <string name="firestrike_contacts_edit">Kontakt bearbeiten</string>
+    <string name="firestrike_contacts_new">Neuer Kontakt</string>
+    <string name="firestrike_contacts_permission_title">Zugriff auf Kontakte nötig</string>
+    <string name="firestrike_contacts_permission_text">Um deine Kontakte zu zeigen, muss die App die Adressbücher auf diesem Gerät lesen. Sie ändert sie nicht: Neue und geänderte Kontakte öffnen sich in deiner Kontakte-App.</string>
+    <string name="firestrike_contacts_empty_title">Keine Kontakte</string>
+    <string name="firestrike_contacts_empty_text">Auf diesem Gerät gibt es keine Kontakte. Um das Adressbuch deines Mail-Kontos hier zu sehen, richte den Kontakte-Abgleich ein.</string>
+    <string name="firestrike_contacts_setup_sync">Kalender und Kontakte einrichten</string>
+    <string name="firestrike_contacts_search">Kontakte suchen</string>
+    <string name="firestrike_contacts_no_match_title">Keine passenden Kontakte</string>
+    <string name="firestrike_contacts_no_match_text">Kein Kontakt passt zu „%1$s“.</string>
+    <string name="firestrike_contacts_gone_title">Kontakt nicht gefunden</string>
+    <string name="firestrike_contacts_gone_text">Dieser Kontakt ist nicht mehr auf dem Gerät.</string>
+    <string name="firestrike_contacts_no_details">Keine Telefonnummern, E-Mail-Adressen oder Postanschriften.</string>
+    <string name="firestrike_contacts_call">Anrufen</string>
+    <string name="firestrike_contacts_write_email">E-Mail schreiben</string>
+    <string name="firestrike_contacts_show_map">Auf Karte zeigen</string>
+</resources>

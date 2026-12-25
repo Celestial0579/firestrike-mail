@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firestrike_common_permission_allow">Zugriff erlauben</string>
+    <string name="firestrike_common_permission_open_settings">App-Einstellungen öffnen</string>
+    <string name="firestrike_common_no_app">Keine App auf diesem Gerät kann das.</string>
+</resources>

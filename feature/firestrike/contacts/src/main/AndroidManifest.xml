@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Contacts tab: read the address books on the device. Asked for on the first open of the tab.
+         The mail code declares and uses the same permission for address suggestions. -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+</manifest>
