@@ -18,6 +18,10 @@ import net.thunderbird.core.featureflag.provider.ProviderMetadata
  * Pinned flags:
  * - Thundermail onboarding: it offers sign-in to an upstream mail service and needs the upstream
  *   OAuth client, which Firestrike Mail does not ship.
+ * - The unfinished Compose message lists (Compose rows in the message list, new message list state):
+ *   the Firestrike message list styles the classic rows (`res/layout/message_list_item.xml`), and the
+ *   Compose rows show the sender address instead of the sender name. Turn them on only together with
+ *   a Firestrike style for them, see FIRESTRIKE.md.
  *
  * If a pinned flag is removed upstream, this file stops compiling; that is intended, see FIRESTRIKE.md.
  */
@@ -49,6 +53,8 @@ internal class FirestrikeFeatureFlagProvider(
 
         val PINNED_FLAGS: Map<String, Boolean> = mapOf(
             GeneratedFeatureFlagKey.THUNDERMAIL_ONBOARDING_ENABLED.key to false,
+            GeneratedFeatureFlagKey.USE_COMPOSE_FOR_MESSAGE_LIST_ITEMS.key to false,
+            GeneratedFeatureFlagKey.ENABLE_MESSAGE_LIST_NEW_STATE.key to false,
         )
     }
 }
