@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Firestrike Mail: colors of the sender tiles in the message list and of the other contact initials
+  (theme attribute contactPictureFallbackBackgroundColors in themes.xml). The tile shows its initial in
+  white, so only the dark brand roles are used, in both themes.
+-->
+<resources>
+    <integer-array name="fs_contact_tile_colors">
+        <item>@color/fs_hell_stahl</item>
+        <item>@color/fs_hell_glut</item>
+        <item>@color/fs_hell_text_leise</item>
+        <item>@color/fs_hell_stahl_tief</item>
+    </integer-array>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Firestrike Mail: background of the check mark that replaces the sender tile of a selected message.
+  Overrides the oval of legacy/ui/legacy with a square, the same size and place as the sender tile.
+-->
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle"
+    >
+
+    <solid android:color="?attr/colorSecondaryContainer" />
+</shape>
