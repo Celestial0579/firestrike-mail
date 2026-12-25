@@ -89,6 +89,14 @@ include(
 
 include(":app-firestrike", ":app-firestrike:theme")
 
+// Firestrike Mail feature modules, used only by app-firestrike (see FIRESTRIKE.md)
+include(
+    ":feature:firestrike:common",
+    ":feature:firestrike:dav",
+    ":feature:firestrike:calendar",
+    ":feature:firestrike:contacts",
+)
+
 include(":benchmarks")
 
 include(

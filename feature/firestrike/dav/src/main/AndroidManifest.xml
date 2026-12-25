@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Only to see whether DAVx5 is installed (package visibility, Android 11 and later). -->
+    <queries>
+        <package android:name="at.bitfire.davdroid" />
+    </queries>
+
+    <application>
+        <activity
+            android:name=".ui.DavSetupActivity"
+            android:exported="false"
+            />
+    </application>
+
+</manifest>

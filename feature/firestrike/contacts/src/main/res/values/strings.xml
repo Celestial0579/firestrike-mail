@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the contacts tab -->
+    <string name="firestrike_contacts_title">Contacts</string>
+    <!-- Content description of the button that closes the contact details -->
+    <string name="firestrike_contacts_back">Back</string>
+    <!-- Content description of the button that opens a contact for editing in the contacts app -->
+    <string name="firestrike_contacts_edit">Edit contact</string>
+    <!-- Content description of the button that opens the contacts app to create a contact -->
+    <string name="firestrike_contacts_new">New contact</string>
+    <!-- Shown when the contacts permission is not granted -->
+    <string name="firestrike_contacts_permission_title">Access to contacts needed</string>
+    <string name="firestrike_contacts_permission_text">To show your contacts, the app needs to read the address books on this device. It does not change them: new and changed contacts open in your contacts app.</string>
+    <string name="firestrike_contacts_empty_title">No contacts</string>
+    <string name="firestrike_contacts_empty_text">There are no contacts on this device. To see the address book of your mail account here, set up contact sync.</string>
+    <string name="firestrike_contacts_setup_sync">Set up calendar and contacts</string>
+    <!-- Label of the search field above the contact list -->
+    <string name="firestrike_contacts_search">Search contacts</string>
+    <string name="firestrike_contacts_no_match_title">No matching contacts</string>
+    <!-- %1$s: the search text -->
+    <string name="firestrike_contacts_no_match_text">No contact matches \"%1$s\".</string>
+    <!-- Shown when the opened contact was deleted in the meantime -->
+    <string name="firestrike_contacts_gone_title">Contact not found</string>
+    <string name="firestrike_contacts_gone_text">This contact is no longer on the device.</string>
+    <string name="firestrike_contacts_no_details">No phone numbers, email addresses or postal addresses.</string>
+    <!-- Accessibility labels of the actions on a phone number, an email address and a postal address -->
+    <string name="firestrike_contacts_call">Call</string>
+    <string name="firestrike_contacts_write_email">Write email</string>
+    <string name="firestrike_contacts_show_map">Show on map</string>
+</resources>

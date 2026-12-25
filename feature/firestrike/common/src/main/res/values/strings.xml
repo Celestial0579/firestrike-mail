@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button that shows the Android permission dialog again -->
+    <string name="firestrike_common_permission_allow">Allow access</string>
+    <!-- Button that opens the Android app settings when the permission dialog is no longer shown -->
+    <string name="firestrike_common_permission_open_settings">Open app settings</string>
+    <!-- Message when no app on the device can handle an action -->
+    <string name="firestrike_common_no_app">No app on this device can do this.</string>
+</resources>

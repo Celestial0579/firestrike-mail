@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Calendar tab: read the calendars on the device. Asked for on the first open of the tab. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+
+</manifest>

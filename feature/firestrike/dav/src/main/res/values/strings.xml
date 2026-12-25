@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the screen that hands calendar and contact sync over to DAVx5 -->
+    <string name="firestrike_dav_title">Calendar and contacts</string>
+    <!-- Content description of the back button -->
+    <string name="firestrike_dav_back">Back</string>
+    <!-- Title of the card shown after a mail account was added and in the account settings -->
+    <string name="firestrike_dav_card_title">Set up calendar and contacts</string>
+    <string name="firestrike_dav_card_text">The Calendar and Contacts tabs show the calendars and address books on this device. The free app DAVx⁵ keeps them in sync with the calendar and contacts server of your mail provider.</string>
+    <string name="firestrike_dav_not_now">Not now</string>
+    <string name="firestrike_dav_no_account">Add a mail account first.</string>
+    <string name="firestrike_dav_choose_account">Choose the account:</string>
+    <!-- %1$s: email address of the account -->
+    <string name="firestrike_dav_account">Account: %1$s</string>
+    <string name="firestrike_dav_lookup_note">The app looks up the server of your mail domain in DNS and asks that server over HTTPS. Only the domain is used, not your address or password.</string>
+    <string name="firestrike_dav_find_server">Find server</string>
+    <!-- %1$s: mail domain, e.g. example.org -->
+    <string name="firestrike_dav_searching">Looking for the calendar and contacts server of %1$s…</string>
+    <!-- %1$s: server URL, or the text firestrike_dav_service_not_found -->
+    <string name="firestrike_dav_found_caldav">Calendar: %1$s</string>
+    <!-- %1$s: server URL, or the text firestrike_dav_service_not_found -->
+    <string name="firestrike_dav_found_carddav">Contacts: %1$s</string>
+    <string name="firestrike_dav_service_not_found">not found</string>
+    <!-- %1$s: mail domain, e.g. example.org -->
+    <string name="firestrike_dav_not_found">No calendar or contacts server was found for %1$s. You can enter the server address in DAVx⁵ yourself.</string>
+    <string name="firestrike_dav_continue">Continue in DAVx⁵</string>
+    <string name="firestrike_dav_continue_calendar">Set up calendar in DAVx⁵</string>
+    <string name="firestrike_dav_continue_contacts">Set up contacts in DAVx⁵</string>
+    <string name="firestrike_dav_password_note">Enter your password in DAVx⁵. This app does not pass it on.</string>
+    <string name="firestrike_dav_open_failed">DAVx⁵ could not be opened.</string>
+    <string name="firestrike_dav_not_installed">DAVx⁵ is not installed. It is free on F-Droid and paid on Google Play.</string>
+    <string name="firestrike_dav_get_f_droid">Get DAVx⁵ on F-Droid</string>
+    <string name="firestrike_dav_get_google_play">Get DAVx⁵ on Google Play</string>
+    <string name="firestrike_dav_store_failed">The store page could not be opened.</string>
+</resources>

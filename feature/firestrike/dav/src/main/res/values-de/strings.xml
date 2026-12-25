@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firestrike_dav_title">Kalender und Kontakte</string>
+    <string name="firestrike_dav_back">Zurück</string>
+    <string name="firestrike_dav_card_title">Kalender und Kontakte einrichten</string>
+    <string name="firestrike_dav_card_text">Die Reiter Kalender und Kontakte zeigen die Kalender und Adressbücher auf diesem Gerät. Die freie App DAVx⁵ gleicht sie mit dem Kalender- und Kontakte-Server deines Mail-Anbieters ab.</string>
+    <string name="firestrike_dav_not_now">Nicht jetzt</string>
+    <string name="firestrike_dav_no_account">Richte zuerst ein Mail-Konto ein.</string>
+    <string name="firestrike_dav_choose_account">Wähle das Konto:</string>
+    <string name="firestrike_dav_account">Konto: %1$s</string>
+    <string name="firestrike_dav_lookup_note">Die App sucht den Server deiner Mail-Domain im DNS und fragt diesen Server über HTTPS. Dabei wird nur die Domain verwendet, nicht deine Adresse und nicht dein Passwort.</string>
+    <string name="firestrike_dav_find_server">Server suchen</string>
+    <string name="firestrike_dav_searching">Suche den Kalender- und Kontakte-Server von %1$s …</string>
+    <string name="firestrike_dav_found_caldav">Kalender: %1$s</string>
+    <string name="firestrike_dav_found_carddav">Kontakte: %1$s</string>
+    <string name="firestrike_dav_service_not_found">nicht gefunden</string>
+    <string name="firestrike_dav_not_found">Für %1$s wurde kein Kalender- oder Kontakte-Server gefunden. Du kannst die Serveradresse in DAVx⁵ selbst eingeben.</string>
+    <string name="firestrike_dav_continue">In DAVx⁵ fortfahren</string>
+    <string name="firestrike_dav_continue_calendar">Kalender in DAVx⁵ einrichten</string>
+    <string name="firestrike_dav_continue_contacts">Kontakte in DAVx⁵ einrichten</string>
+    <string name="firestrike_dav_password_note">Gib dein Passwort in DAVx⁵ ein. Diese App gibt es nicht weiter.</string>
+    <string name="firestrike_dav_open_failed">DAVx⁵ konnte nicht geöffnet werden.</string>
+    <string name="firestrike_dav_not_installed">DAVx⁵ ist nicht installiert. Bei F-Droid ist es kostenlos, bei Google Play kostenpflichtig.</string>
+    <string name="firestrike_dav_get_f_droid">DAVx⁵ bei F-Droid holen</string>
+    <string name="firestrike_dav_get_google_play">DAVx⁵ bei Google Play holen</string>
+    <string name="firestrike_dav_store_failed">Die Store-Seite konnte nicht geöffnet werden.</string>
+</resources>

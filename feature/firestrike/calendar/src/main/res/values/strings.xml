@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the calendar tab -->
+    <string name="firestrike_calendar_title">Calendar</string>
+    <!-- Content description of the button that opens the calendar app to create an event -->
+    <string name="firestrike_calendar_new_event">New event</string>
+    <!-- Shown when the calendar permission is not granted -->
+    <string name="firestrike_calendar_permission_title">Access to calendars needed</string>
+    <string name="firestrike_calendar_permission_text">To show your appointments, the app needs to read the calendars on this device. It does not change them: new and changed events open in your calendar app.</string>
+    <!-- Buttons to switch between the list of upcoming events and the month view -->
+    <string name="firestrike_calendar_mode_agenda">Agenda</string>
+    <string name="firestrike_calendar_mode_month">Month</string>
+    <!-- Shown for an event without title -->
+    <string name="firestrike_calendar_no_title">(No title)</string>
+    <string name="firestrike_calendar_all_day">All day</string>
+    <!-- Start and end time of an event, for example "09:00 – 10:30" -->
+    <string name="firestrike_calendar_time_range">%1$s – %2$s</string>
+    <!-- Content description of the button that opens an event for editing in the calendar app -->
+    <string name="firestrike_calendar_edit_event">Edit event</string>
+    <string name="firestrike_calendar_empty_title">No upcoming events</string>
+    <string name="firestrike_calendar_empty_text">There are no events in the next 8 weeks. To see the calendars of your mail account here, set up calendar sync.</string>
+    <string name="firestrike_calendar_setup_sync">Set up calendar and contacts</string>
+    <!-- %1$s: the date, for example "Friday, December 25" -->
+    <string name="firestrike_calendar_today_header">Today, %1$s</string>
+    <string name="firestrike_calendar_previous_month">Previous month</string>
+    <string name="firestrike_calendar_next_month">Next month</string>
+    <string name="firestrike_calendar_no_events_on_day">No events on this day.</string>
+</resources>
