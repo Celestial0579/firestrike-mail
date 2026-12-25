@@ -181,7 +181,7 @@
         <item name="messageListSwipeMoveColor">@color/fs_hell_stahl</item>
 
         <item name="contactPictureFallbackDefaultBackgroundColor">#ffababab</item>
-        <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_light</item>
+        <item name="contactPictureFallbackBackgroundColors">@array/fs_contact_tile_colors</item>
         <item name="contactTokenBackgroundColor">@color/fs_hell_flaeche_tief</item>
         <item name="tintColorBulletPointPositive">#77aa22</item>
         <item name="tintColorBulletPointNegative">#dd2222</item>
@@ -221,7 +221,7 @@
 
         <item name="contactTokenBackgroundColor">@color/fs_dunkel_flaeche_tief</item>
         <item name="contactPictureFallbackDefaultBackgroundColor">#ff606060</item>
-        <item name="contactPictureFallbackBackgroundColors">@array/contact_picture_fallback_background_colors_dark</item>
+        <item name="contactPictureFallbackBackgroundColors">@array/fs_contact_tile_colors</item>
         <item name="tintColorBulletPointPositive">#77aa22</item>
         <item name="tintColorBulletPointNegative">#dd2222</item>
         <item name="tintColorBulletPointNeutral">#bbb</item>

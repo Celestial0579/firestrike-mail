@@ -24,11 +24,35 @@ possible, so the branch can be moved to every new upstream release.
 | Donations | none (`feature:funding:noop`): no donation screen, no reminder, no settings entry |
 | OAuth | no client registrations (`FirestrikeOAuthConfigurationFactory` is empty); accounts sign in with user name and password |
 | Remote feature flags | off: the remote catalog is not in the evaluator (upstream fix #12168, cherry-picked); checked in CI |
-| Pinned feature flags | `FirestrikeFeatureFlagProvider` keeps upstream service sign-ins (Thundermail onboarding) off |
+| Pinned feature flags | `FirestrikeFeatureFlagProvider` keeps upstream service sign-ins (Thundermail onboarding) and the unfinished Compose message lists off |
+| Message list | square sender tiles (initial on a brand color, or the contact photo); defaults: sender above subject, swipe right to archive, swipe left to delete (see "Message list" below) |
 | About screen, links | Firestrike texts; website, support and authors links point to this repository |
 | Settings import | "Import settings" (file and QR code) works as upstream, with neutral texts |
 | Store texts | `app-metadata/io.github.celestial0579.firestrikemail/` (en-US, de-DE) |
 | Calendar and contacts | bottom bar Mail / Calendar / Contacts; calendar and contacts tabs read the calendars and address books on the device; setup of the sync hands off to DAVx5 (see "Calendar and contacts") |
+
+### Message list
+
+The message list is the upstream list (`LegacyMessageListFragment` with the classic rows), styled by the
+Firestrike theme and by resources of `app-firestrike` that replace upstream resources of the same name. No
+shared code is changed.
+
+- `res/layout/message_list_item.xml` is a copy of the upstream row with a square sender tile instead of a
+  circle. `MessageListItemLayoutTest` fails when an upstream release changes the view ids or view types of
+  the upstream row; then copy the new upstream layout and make the same change again.
+- `res/drawable/message_list_item_selection_background.xml`: square background of the check mark of a
+  selected message.
+- `res/values/inbox.xml`: tile colors from the dark brand roles (white initials), set as
+  `contactPictureFallbackBackgroundColors` in `themes.xml`.
+- `inbox/FirestrikeInboxDefaults.kt`: at app start, writes the Firestrike defaults (sender above subject,
+  swipe right archive, swipe left delete) for each of these settings that was never saved. Settings the user
+  changed or imported are kept; all of them can be changed in the settings.
+- The upstream Compose message list rows and the new message list state are pinned off: they are unfinished
+  upstream (off in all upstream apps; the Compose rows show the sender address instead of the name).
+
+Not possible without changes to shared code, so not done: a separate subject line under the sender (subject
+and preview share one text view), a "Focused / Other" split (upstream has no such classification), Firestrike
+defaults as constants instead of written values, and square avatars in the Compose message list.
 
 ### Upstream text that can still be visible
 
@@ -159,6 +183,10 @@ GitHub runs scheduled workflows and issue or pull request workflows from the def
    Take over new dependencies, Koin modules, manifest entries, build settings and test changes. Keep
    the Firestrike choices: noop funding, noop telemetry, empty OAuth, `foss` only, no badging,
    dependency guard or baseline profiles.
+   Carry upstream changes of the message list row into the Firestrike copy:
+   `git diff <old tag> THUNDERBIRD_<major>_<minor> -- legacy/ui/legacy/src/main/res/layout/message_list_item.xml`.
+   If upstream removes the pinned message list flags (Compose list finished), the build breaks on purpose:
+   check the new list in the Firestrike theme before dropping the pins and the layout copy.
 5. Search the new upstream strings for brand names the user can see and override them in
    `app-firestrike/src/main/res/values/strings.xml` and `values-de/strings.xml`:
    `git grep -n -i -E "thunderbird|k-9|mozilla|thundermail" -- '*/src/main/res/values/*.xml' '*/src/main/res/values-de/*.xml'`

@@ -27,6 +27,24 @@ class FirestrikeFeatureFlagProviderTest {
     }
 
     @Test
+    fun `compose message list rows are always disabled`() {
+        val provider = FirestrikeFeatureFlagProvider(delegate = AlwaysEnabledProvider())
+
+        val result = provider.provide(GeneratedFeatureFlagKey.USE_COMPOSE_FOR_MESSAGE_LIST_ITEMS)
+
+        assertThat(result).isEqualTo(FeatureFlagResult.Disabled)
+    }
+
+    @Test
+    fun `new message list state is always disabled`() {
+        val provider = FirestrikeFeatureFlagProvider(delegate = AlwaysEnabledProvider())
+
+        val result = provider.provide(GeneratedFeatureFlagKey.ENABLE_MESSAGE_LIST_NEW_STATE)
+
+        assertThat(result).isEqualTo(FeatureFlagResult.Disabled)
+    }
+
+    @Test
     fun `other flags are passed to the delegate`() {
         val provider = FirestrikeFeatureFlagProvider(delegate = AlwaysEnabledProvider())
 
