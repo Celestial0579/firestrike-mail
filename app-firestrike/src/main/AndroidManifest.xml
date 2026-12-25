@@ -20,6 +20,13 @@
             android:theme="@style/Theme.Firestrike.DayNight.Dialog.Translucent"
             />
 
+        <!-- Calendar and contacts tabs (see FIRESTRIKE.md, "Calendar and contacts") -->
+        <activity
+            android:name="io.github.celestial0579.firestrikemail.shell.FirestrikeHomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            />
+
         <activity
             android:name="com.fsck.k9.ui.notification.DeleteConfirmationActivity"
             android:excludeFromRecents="true"

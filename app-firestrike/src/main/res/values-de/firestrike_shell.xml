@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firestrike_shell_tab_mail">E-Mail</string>
+    <string name="firestrike_shell_tab_calendar">Kalender</string>
+    <string name="firestrike_shell_tab_contacts">Kontakte</string>
+
+    <string name="firestrike_shell_dav_setup_title">Kalender und Kontakte einrichten</string>
+    <string name="firestrike_shell_dav_setup_summary">Kalender und Adressbücher dieses Kontos mit DAVx5 abgleichen</string>
+</resources>

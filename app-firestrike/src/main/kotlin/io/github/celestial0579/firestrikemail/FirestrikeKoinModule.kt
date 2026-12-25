@@ -9,6 +9,7 @@ import io.github.celestial0579.firestrikemail.dev.developmentModuleAdditions
 import io.github.celestial0579.firestrikemail.feature.featureModule
 import io.github.celestial0579.firestrikemail.featureflag.firestrikeFeatureFlagModule
 import io.github.celestial0579.firestrikemail.provider.providerModule
+import io.github.celestial0579.firestrikemail.shell.shellModule
 import io.github.celestial0579.firestrikemail.widget.provider.MessageListWidgetProvider
 import io.github.celestial0579.firestrikemail.widget.provider.UnreadWidgetProvider
 import io.github.celestial0579.firestrikemail.widget.widgetModule
@@ -24,6 +25,7 @@ val appModule = module {
     includes(widgetModule)
     includes(featureModule)
     includes(providerModule)
+    includes(shellModule)
 
     single(named("ClientInfoAppName")) { BuildConfig.CLIENT_INFO_APP_NAME }
     single(named("ClientInfoAppVersion")) { BuildConfig.VERSION_NAME }

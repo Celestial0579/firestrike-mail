@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Firestrike Mail: bottom bar Mail / Calendar / Contacts and the calendar and contacts entry in the account
+     settings (see FIRESTRIKE.md, "Calendar and contacts"). -->
+<resources>
+    <dimen name="firestrike_shell_bottom_bar_height">64dp</dimen>
+
+    <!-- Bottom bar tabs -->
+    <string name="firestrike_shell_tab_mail">Mail</string>
+    <string name="firestrike_shell_tab_calendar">Calendar</string>
+    <string name="firestrike_shell_tab_contacts">Contacts</string>
+
+    <!-- Entry in the account settings that opens the calendar and contacts setup -->
+    <string name="firestrike_shell_dav_setup_title">Set up calendar and contacts</string>
+    <string name="firestrike_shell_dav_setup_summary">Sync the calendars and address books of this account with DAVx5</string>
+</resources>
