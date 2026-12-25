@@ -101,6 +101,31 @@ jobs:
           path: app-firestrike/build/outputs/apk/foss/release/*.apk
           if-no-files-found: error
 
+      # Test install of the small minified build: signed with a throwaway key made on this runner
+      # with the public Android debug-key parameters (no secret; a new key every run, so the
+      # previous test install has to be removed before installing the next one).
+      - name: Sign release APK for test installs
+        run: |
+          set -eu
+          apk=$(ls app-firestrike/build/outputs/apk/foss/release/*-unsigned.apk)
+          bt=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
+          keytool -genkeypair -noprompt -keystore "$RUNNER_TEMP/test.keystore" -storetype PKCS12 \
+            -storepass android -keypass android -alias androiddebugkey \
+            -dname "CN=Android Debug,O=Android,C=US" -keyalg RSA -keysize 2048 -validity 365
+          "$bt/zipalign" -P 16 -f 4 "$apk" "$RUNNER_TEMP/aligned.apk"
+          mkdir -p build/test-apk
+          "$bt/apksigner" sign --ks "$RUNNER_TEMP/test.keystore" --ks-pass pass:android \
+            --key-pass pass:android --out build/test-apk/firestrike-mail-test.apk "$RUNNER_TEMP/aligned.apk"
+          "$bt/apksigner" verify build/test-apk/firestrike-mail-test.apk
+          ls -l build/test-apk/firestrike-mail-test.apk
+
+      - name: Upload test-signed release APK
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: firestrike-mail-test-signed
+          path: build/test-apk/firestrike-mail-test.apk
+          if-no-files-found: error
+
   unit-test:
     name: Quality - unit tests
     runs-on: ubuntu-latest
