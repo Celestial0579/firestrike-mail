@@ -28,6 +28,7 @@ possible, so the branch can be moved to every new upstream release.
 | About screen, links | Firestrike texts; website, support and authors links point to this repository |
 | Settings import | "Import settings" (file and QR code) works as upstream, with neutral texts |
 | Store texts | `app-metadata/io.github.celestial0579.firestrikemail/` (en-US, de-DE) |
+| Calendar and contacts | bottom bar Mail / Calendar / Contacts; calendar and contacts tabs read the calendars and address books on the device; setup of the sync hands off to DAVx5 (see "Calendar and contacts") |
 
 ### Upstream text that can still be visible
 
@@ -40,6 +41,44 @@ possible, so the branch can be moved to every new upstream release.
   texts are English, while a few texts of the shared Compose screens can follow the system language
   (Compose resources cannot be filtered by language).
 - Upstream issue templates and contributor documents in the repository itself are unchanged.
+
+## Calendar and contacts
+
+The app does not sync calendars or contacts itself. It shows what is on the device (Android
+`CalendarContract` and `ContactsContract`, filled for example by DAVx5) and leaves creating and changing
+entries to the calendar and contacts apps of the device (`ACTION_INSERT`, `ACTION_EDIT`).
+
+| Module | Content |
+|--------|---------|
+| `feature/firestrike/common` | permission handling (asked on the first open of a tab, clear text when denied), square buttons, icons |
+| `feature/firestrike/dav` | screen "Set up calendar and contacts": finds the CalDAV and CardDAV server of the mail domain (RFC 6764: DNS `SRV`/`TXT` records `_caldavs._tcp` and `_carddavs._tcp`, else `https://<domain>/.well-known/caldav` and `/.well-known/carddav`) and opens the DAVx5 login screen with the server URL and the user name. The password is typed in DAVx5 and never passed. Without DAVx5 the screen offers its F-Droid and Google Play pages. The module contains no DAVx5 code. |
+| `feature/firestrike/calendar` | calendar tab: agenda (8 weeks) and month view |
+| `feature/firestrike/contacts` | contacts tab: list with search, contact details (call, write email, show on map) |
+
+The modules are used only by `app-firestrike`. The app module adds the bottom bar, the
+`FirestrikeHomeActivity` with the calendar and contacts tabs and the hooks described in the next section
+(`app-firestrike/src/main/kotlin/io/github/celestial0579/firestrikemail/shell/`).
+
+## Changes to shared modules
+
+None. The shared modules are unchanged; only the root `settings.gradle.kts` gets an `include` block for
+the `:feature:firestrike:*` modules, next to the existing `app-firestrike` line. The Firestrike features are
+attached from `app-firestrike` at run time, in `FirestrikeShellHooks` (registered in
+`FirestrikeApp.onCreate()`):
+
+- **Bottom bar on the mail screen.** When `com.fsck.k9.activity.MessageHomeActivity` starts, a Compose
+  bottom bar is added to its `content_container` (`FrameLayout`, id from `legacy/ui/base`) and the
+  existing children get a bottom margin of the bar height. The bar hides while the keyboard is open.
+- **Setup after a new account.** When the mail screen starts and an account exists that the app has not
+  seen before, the screen "Set up calendar and contacts" opens once. Accounts that existed before this
+  version are not offered (`NewAccountTracker`).
+- **Account settings entry.** When `com.fsck.k9.ui.settings.account.AccountSettingsFragment` is created
+  for its main page (screen key `main`, argument `accountUuid`), the entry "Set up calendar and contacts"
+  is added at the end of the page.
+
+These hooks depend on the class names, the view id `content_container`, the screen key `main` and the
+argument name `accountUuid` of the shared code. Check them after every upstream update (see "Moving to a
+new upstream release").
 
 ## Licenses
 
@@ -73,6 +112,8 @@ Requirements: JDK 21 and about 16 GB of RAM for Gradle (the build uses `-Xmx10g`
 ./gradlew :app-firestrike:assembleFossDebug      # debug APK
 ./gradlew :app-firestrike:assembleFossRelease    # release APK, unsigned
 ./gradlew :app-firestrike:testFossDebugUnitTest  # unit tests
+./gradlew :feature:firestrike:common:testDebugUnitTest :feature:firestrike:dav:testDebugUnitTest \
+  :feature:firestrike:calendar:testDebugUnitTest :feature:firestrike:contacts:testDebugUnitTest
 ./gradlew :app-firestrike:lintFossDebug          # Android lint
 sh tools/branding/check.sh                       # brand files match the pinned branding commit
 sh tools/firestrike/check-remote-flags.sh        # remote feature flag catalog stays off
@@ -90,8 +131,10 @@ level (26.1 → 260100).
 
 1. checks: brand files, remote feature flag tripwire, no upstream workflows present
 2. debug APK, unsigned release APK (uploaded as artifacts), unit tests and lint of `app-firestrike`
+   and the modules under `feature/firestrike/`
 3. lint policy: upstream modules keep the upstream setting (warnings allowed, `config/lint/lint.xml`);
-   `app-firestrike` itself must have no lint finding at all (`tools/firestrike/check-own-lint.py`)
+   `app-firestrike` and `feature/firestrike/*` must have no lint finding at all
+   (`tools/firestrike/check-own-lint.py`)
 
 ### Upstream workflows
 
@@ -108,7 +151,8 @@ GitHub runs scheduled workflows and issue or pull request workflows from the def
 2. Rebase: `git rebase --onto THUNDERBIRD_<major>_<minor> <old tag> firestrike`
 3. Conflicts:
    - Upstream workflow changed (modify/delete conflict): keep it deleted, `git rm <file>`.
-   - `settings.gradle.kts`: keep the line `include(":app-firestrike", ":app-firestrike:theme")`.
+   - `settings.gradle.kts`: keep the line `include(":app-firestrike", ":app-firestrike:theme")` and the
+     `include` block of the `:feature:firestrike:*` modules below it.
    - `NOTICE`: keep the Firestrike lines at the end.
    - The cherry-picked remote flag fix: if upstream already contains it, drop the commit.
 4. Compare `app-firestrike` with the new `app-k9mail`: `git diff <old tag> THUNDERBIRD_<major>_<minor> -- app-k9mail`.
@@ -119,8 +163,12 @@ GitHub runs scheduled workflows and issue or pull request workflows from the def
    `app-firestrike/src/main/res/values/strings.xml` and `values-de/strings.xml`:
    `git grep -n -i -E "thunderbird|k-9|mozilla|thundermail" -- '*/src/main/res/values/*.xml' '*/src/main/res/values-de/*.xml'`
    Also check new hardcoded URLs: `git grep -n -E "https?://" -- '*.kt' '*.java'` (diff against the old tag).
-6. Check new feature flags in `config/featureflag/thunderbird_mobile_featureflag.catalog.json`; pin
+6. Check the hooks of "Changes to shared modules": `MessageHomeActivity` still uses a layout with a
+   `FrameLayout` `content_container`, `AccountSettingsFragment` still has the argument `accountUuid` and
+   the main screen key `main` in `account_settings.xml`. Try the bottom bar and the account settings
+   entry in a debug build.
+7. Check new feature flags in `config/featureflag/thunderbird_mobile_featureflag.catalog.json`; pin
    flags that connect to upstream services in `FirestrikeFeatureFlagProvider` (a removed pinned flag
    breaks the build on purpose).
-7. Update `versionName`, `versionCode` and the changelog in `app-firestrike/src/main/res/raw/`.
-8. Run the commands from "Build"; push; CI must be green.
+8. Update `versionName`, `versionCode` and the changelog in `app-firestrike/src/main/res/raw/`.
+9. Run the commands from "Build"; push; CI must be green.
