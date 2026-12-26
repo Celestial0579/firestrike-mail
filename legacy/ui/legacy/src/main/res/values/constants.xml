@@ -7,4 +7,6 @@
     <string name="app_authors_url" translatable="false">https://github.com/thunderbird/thunderbird-android/graphs/contributors</string>
     <string name="app_source_url" translatable="false">https://github.com/thunderbird/thunderbird-android</string>
     <string name="app_license_url" translatable="false">https://www.apache.org/licenses/LICENSE-2.0</string>
+    <!-- Empty: no privacy policy entry on the About screen. An app module sets its own address. -->
+    <string name="app_privacy_policy_url" translatable="false"></string>
 </resources>

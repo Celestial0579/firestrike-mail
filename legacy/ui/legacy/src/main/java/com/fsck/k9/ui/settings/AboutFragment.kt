@@ -246,6 +246,18 @@ fun AboutScreen(
                 onClick = displayForum,
             )
 
+            // Shown only when the app module sets app_privacy_policy_url (Firestrike Mail; empty upstream).
+            val privacyPolicyUrl = stringResource(R.string.app_privacy_policy_url)
+            if (privacyPolicyUrl.isNotEmpty()) {
+                val context = LocalContext.current
+                SectionContent(
+                    sectionLabel = stringResource(R.string.about_privacy_policy_title),
+                    sectionText = privacyPolicyUrl,
+                    sectionImageId = DesignSystemR.drawable.ic_security,
+                    onClick = { context.openUrl(privacyPolicyUrl) },
+                )
+            }
+
             SectionTitle(title = librariesTitle)
             LibraryList(libraries = libraries)
         }

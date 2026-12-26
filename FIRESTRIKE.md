@@ -68,7 +68,7 @@ deinstallieren (Einstellungen vorher exportieren).
 | Remote feature flags | off: the remote catalog is not in the evaluator (upstream fix #12168, cherry-picked); checked in CI |
 | Pinned feature flags | `FirestrikeFeatureFlagProvider` keeps upstream service sign-ins (Thundermail onboarding) and the unfinished Compose message lists off |
 | Message list | square sender tiles (initial on a brand color, or the contact photo); defaults: sender above subject, swipe right to archive, swipe left to delete (see "Message list" below) |
-| About screen, links | Firestrike texts; website, support and authors links point to this repository |
+| About screen, links | Firestrike texts; website, support and authors links point to this repository; "Privacy policy" entry links to [PRIVACY-FIRESTRIKE.md](PRIVACY-FIRESTRIKE.md) |
 | Settings import | "Import settings" (file and QR code) works as upstream, with neutral texts |
 | Store texts | `app-metadata/io.github.celestial0579.firestrikemail/` (en-US, de-DE) |
 | Calendar and contacts | bottom bar Mail / Calendar / Contacts; calendar and contacts tabs read the calendars and address books on the device; setup of the sync hands off to DAVx5 (see "Calendar and contacts") |
@@ -127,7 +127,11 @@ The modules are used only by `app-firestrike`. The app module adds the bottom ba
 
 ## Changes to shared modules
 
-None. The shared modules are unchanged; only the root `settings.gradle.kts` gets an `include` block for
+One small addition: the About screen (`legacy/ui/legacy`, `AboutFragment.kt`) shows a "Privacy policy" entry
+when the string `app_privacy_policy_url` is not empty. The shared default is empty, so the upstream apps
+are unchanged; `app-firestrike` sets it to [PRIVACY-FIRESTRIKE.md](PRIVACY-FIRESTRIKE.md) (Google Play wants
+the privacy policy linked in the app). `AboutPrivacyLinkTest` fails if a rebase drops the entry. Apart from
+that the shared modules are unchanged; only the root `settings.gradle.kts` gets an `include` block for
 the `:feature:firestrike:*` modules, next to the existing `app-firestrike` line. The Firestrike features are
 attached from `app-firestrike` at run time, in `FirestrikeShellHooks` (registered in
 `FirestrikeApp.onCreate()`):
