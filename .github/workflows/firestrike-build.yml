@@ -118,12 +118,15 @@ jobs:
             --key-pass pass:android --out build/test-apk/firestrike-mail-test.apk "$RUNNER_TEMP/aligned.apk"
           "$bt/apksigner" verify build/test-apk/firestrike-mail-test.apk
           ls -l build/test-apk/firestrike-mail-test.apk
+          (cd build/test-apk && sha256sum firestrike-mail-test.apk > SHA256SUMS && sha256sum -c SHA256SUMS)
 
       - name: Upload test-signed release APK
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: firestrike-mail-test-signed
-          path: build/test-apk/firestrike-mail-test.apk
+          path: |
+            build/test-apk/firestrike-mail-test.apk
+            build/test-apk/SHA256SUMS
           if-no-files-found: error
 
   unit-test:

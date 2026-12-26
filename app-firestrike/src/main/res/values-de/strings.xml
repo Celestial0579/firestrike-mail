@@ -3,6 +3,7 @@
     <string name="app_name">Firestrike Mail</string>
 
     <string name="about_app_authors_k9">Mitwirkende an Firestrike Mail</string>
+    <string name="about_website_title">Echte Quelle und Quellcode</string>
     <string name="about_app_authors_thunderbird">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
 
     <string name="onboarding_welcome_import_button">Einstellungen importieren</string>

@@ -15,6 +15,10 @@ Firestrike Mail is an open-source email app for IMAP and POP3 accounts. It talks
 * No donation prompts and no remote feature switches
 * During account setup the app looks up the server settings for your email domain, see the privacy note in the source repository
 
+<b>Genuine sources</b>
+
+The app comes only from Google Play (developer Celestial0579) and from the releases at https://github.com/Celestial0579/firestrike-mail. Any other copy is not from me. How to check a download: see "Genuine sources" in the repository.
+
 <b>Source code</b>
 
 Source code, issues and the privacy note: https://github.com/Celestial0579/firestrike-mail
