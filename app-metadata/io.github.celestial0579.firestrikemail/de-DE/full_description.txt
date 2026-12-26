@@ -15,6 +15,10 @@ Firestrike Mail ist eine quelloffene E-Mail-App für IMAP- und POP3-Konten. Sie 
 * Keine Spendenaufrufe und keine Fernschalter für Funktionen
 * Beim Einrichten eines Kontos sucht die App die Servereinstellungen zu deiner E-Mail-Domain, siehe Datenschutzhinweis im Quellcode-Repository
 
+<b>Echte Quellen</b>
+
+Die App gibt es nur bei Google Play (Entwickler Celestial0579) und unter den Releases auf https://github.com/Celestial0579/firestrike-mail. Jede andere Kopie stammt nicht von mir. So prüfst du einen Download: siehe "Genuine sources" im Repository.
+
 <b>Quellcode</b>
 
 Quellcode, Fehlermeldungen und Datenschutzhinweis: https://github.com/Celestial0579/firestrike-mail

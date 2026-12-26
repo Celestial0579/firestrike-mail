@@ -14,6 +14,48 @@ possible, so the branch can be moved to every new upstream release.
 - Languages: English and German
 - Flavor: `foss` only (no Google Play billing)
 - Privacy: see [PRIVACY-FIRESTRIKE.md](PRIVACY-FIRESTRIKE.md)
+- Genuine sources: see [Genuine sources](#genuine-sources) below
+
+## Genuine sources
+
+Firestrike Mail comes only from these two places:
+
+- Google Play, developer **Celestial0579** (once the app is listed there)
+- the [releases of this repository](https://github.com/Celestial0579/firestrike-mail/releases), account **Celestial0579**
+
+Every other copy (other app stores, download sites, APKs sent by mail or chat) is not from me, even if it
+carries the same name or icon.
+
+How to check an APK from the releases page:
+
+1. Each release has a file `SHA256SUMS` next to the APK. In the download folder run
+   `sha256sum -c SHA256SUMS` (macOS: `shasum -a 256 -c SHA256SUMS`, Windows PowerShell:
+   `Get-FileHash <file>.apk`) and compare with the line in `SHA256SUMS`.
+2. Check the signing certificate: `apksigner verify --print-certs <file>.apk` must show the SHA-256
+   fingerprint of the table below.
+
+| Source | Signing certificate SHA-256 |
+|---|---|
+| GitHub releases | added with the first signed release |
+| Google Play | added when the app is listed on Google Play |
+
+Google Play signs the app with its own key, so the GitHub and the Google Play copies have different
+fingerprints and cannot update each other: to switch, uninstall the app first (export your settings
+before, see "Import settings").
+
+### Echte Quellen (Deutsch)
+
+Firestrike Mail gibt es nur bei Google Play (Entwickler **Celestial0579**, sobald die App dort steht) und
+unter den [Releases dieses Repositorys](https://github.com/Celestial0579/firestrike-mail/releases). Alle
+anderen Kopien (andere App-Stores, Download-Seiten, per Mail oder Chat geschickte APKs) stammen nicht von
+mir, auch wenn sie denselben Namen oder dasselbe Symbol tragen.
+
+Prüfen: Neben jeder APK liegt die Datei `SHA256SUMS`; `sha256sum -c SHA256SUMS` (Windows:
+`Get-FileHash <datei>.apk`) muss passen. Der SHA-256-Fingerabdruck des Signaturzertifikats
+(`apksigner verify --print-certs <datei>.apk`) muss mit der Tabelle oben übereinstimmen. Google Play
+signiert mit einem eigenen Schlüssel: Die Kopie von GitHub und die von Google Play haben verschiedene
+Fingerabdrücke und können sich nicht gegenseitig aktualisieren; zum Wechseln die App vorher
+deinstallieren (Einstellungen vorher exportieren).
 
 ## What is different from the upstream apps
 
@@ -26,7 +68,7 @@ possible, so the branch can be moved to every new upstream release.
 | Remote feature flags | off: the remote catalog is not in the evaluator (upstream fix #12168, cherry-picked); checked in CI |
 | Pinned feature flags | `FirestrikeFeatureFlagProvider` keeps upstream service sign-ins (Thundermail onboarding) and the unfinished Compose message lists off |
 | Message list | square sender tiles (initial on a brand color, or the contact photo); defaults: sender above subject, swipe right to archive, swipe left to delete (see "Message list" below) |
-| About screen, links | Firestrike texts; website, support and authors links point to this repository |
+| About screen, links | Firestrike texts; website, support and authors links point to this repository; "Privacy policy" entry links to [PRIVACY-FIRESTRIKE.md](PRIVACY-FIRESTRIKE.md) |
 | Settings import | "Import settings" (file and QR code) works as upstream, with neutral texts |
 | Store texts | `app-metadata/io.github.celestial0579.firestrikemail/` (en-US, de-DE) |
 | Calendar and contacts | bottom bar Mail / Calendar / Contacts; calendar and contacts tabs read the calendars and address books on the device; setup of the sync hands off to DAVx5 (see "Calendar and contacts") |
@@ -85,7 +127,11 @@ The modules are used only by `app-firestrike`. The app module adds the bottom ba
 
 ## Changes to shared modules
 
-None. The shared modules are unchanged; only the root `settings.gradle.kts` gets an `include` block for
+One small addition: the About screen (`legacy/ui/legacy`, `AboutFragment.kt`) shows a "Privacy policy" entry
+when the string `app_privacy_policy_url` is not empty. The shared default is empty, so the upstream apps
+are unchanged; `app-firestrike` sets it to [PRIVACY-FIRESTRIKE.md](PRIVACY-FIRESTRIKE.md) (Google Play wants
+the privacy policy linked in the app). `AboutPrivacyLinkTest` fails if a rebase drops the entry. Apart from
+that the shared modules are unchanged; only the root `settings.gradle.kts` gets an `include` block for
 the `:feature:firestrike:*` modules, next to the existing `app-firestrike` line. The Firestrike features are
 attached from `app-firestrike` at run time, in `FirestrikeShellHooks` (registered in
 `FirestrikeApp.onCreate()`):
@@ -144,7 +190,17 @@ sh tools/firestrike/check-remote-flags.sh        # remote feature flag catalog s
 ```
 
 APKs end up in `app-firestrike/build/outputs/apk/foss/`. Release builds are unsigned; sign them with
-your own key (`apksigner`). The version follows the upstream release the branch is based on:
+your own key (`apksigner`).
+
+A GitHub release carries only the signed APK and its checksum file, never an app bundle (AAB):
+
+```sh
+zipalign -P 16 -f 4 app-firestrike-foss-release-unsigned.apk aligned.apk
+apksigner sign --ks <keystore> --out firestrike-mail-<version>.apk aligned.apk
+apksigner verify --print-certs firestrike-mail-<version>.apk   # fingerprint must match "Genuine sources"
+sha256sum firestrike-mail-<version>.apk > SHA256SUMS
+gh release upload <tag> firestrike-mail-<version>.apk SHA256SUMS
+``` The version follows the upstream release the branch is based on:
 `versionName` is the upstream version, `versionCode` is major × 10000 + minor × 100 + Firestrike patch
 level (26.1 → 260100).
 
@@ -154,7 +210,8 @@ level (26.1 → 260100).
 (workflow_dispatch). It uses no secrets:
 
 1. checks: brand files, remote feature flag tripwire, no upstream workflows present
-2. debug APK, unsigned release APK (uploaded as artifacts), unit tests and lint of `app-firestrike`
+2. debug APK, unsigned release APK and a test-signed release APK with its `SHA256SUMS` (uploaded as
+   artifacts), unit tests and lint of `app-firestrike`
    and the modules under `feature/firestrike/`
 3. lint policy: upstream modules keep the upstream setting (warnings allowed, `config/lint/lint.xml`);
    `app-firestrike` and `feature/firestrike/*` must have no lint finding at all

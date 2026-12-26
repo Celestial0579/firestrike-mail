@@ -2,6 +2,8 @@
 <resources>
     <string name="app_webpage_url" translatable="false">https://github.com/Celestial0579/firestrike-mail</string>
     <string name="user_forum_url" translatable="false">https://github.com/Celestial0579/firestrike-mail/issues</string>
+    <!-- Privacy policy entry on the About screen (Google Play wants the link in the app). -->
+    <string name="app_privacy_policy_url" translatable="false">https://github.com/Celestial0579/firestrike-mail/blob/firestrike/PRIVACY-FIRESTRIKE.md</string>
     <string name="app_authors_url" translatable="false">https://github.com/Celestial0579/firestrike-mail/graphs/contributors</string>
     <string name="message_header_mua" translatable="false">Firestrike Mail for Android</string>
 </resources>

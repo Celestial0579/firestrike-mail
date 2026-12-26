@@ -8,6 +8,8 @@
 
     <!-- About screen -->
     <string name="about_app_authors_k9">Firestrike Mail contributors</string>
+    <!-- The website entry links to this repository, the only download source besides Google Play. -->
+    <string name="about_website_title">Genuine source and source code</string>
     <string name="about_app_authors_thunderbird">Firestrike Mail - built from Thunderbird for Android open-source code; not affiliated with Mozilla.</string>
 
     <!-- Onboarding welcome screen -->

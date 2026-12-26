@@ -11,6 +11,7 @@
     <string name="about_website_title">Webseite</string>
     <string name="get_help_title">Hilfe erhalten</string>
     <string name="user_forum_title">Anwenderforum</string>
+    <string name="about_privacy_policy_title">Datenschutzerklärung</string>
     <string name="about_libraries">Bibliotheken</string>
     <string name="license">Lizenz</string>
     <string name="changelog_title">Änderungsprotokoll</string>

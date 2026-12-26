@@ -1,3 +1,8 @@
+> **Firestrike Mail:** this fork builds Firestrike Mail from the `firestrike` branch, see
+> [FIRESTRIKE.md](FIRESTRIKE.md). Genuine copies come only from Google Play (developer Celestial0579) and
+> the [releases of this repository](https://github.com/Celestial0579/firestrike-mail/releases); how to
+> check them: [Genuine sources](FIRESTRIKE.md#genuine-sources). The text below is the upstream README.
+
 # Thunderbird for Android
 
 <a href="https://play.google.com/store/apps/details?id=net.thunderbird.android&referrer=utm_campaign%3Dandroid_metadata%26utm_medium%3Dweb%26utm_source%3Dgithub.com%26utm_content%3Dbadge" target="_blank"><img src="./docs/assets/get-it-on-play.png" alt="Get it on Google Play" height="28"></a>
